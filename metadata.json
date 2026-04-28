@@ -1,0 +1,6 @@
+{
+  "name": "GitHub Connectivity Test",
+  "description": "A simple Hello World application to verify GitHub connectivity and deployment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
